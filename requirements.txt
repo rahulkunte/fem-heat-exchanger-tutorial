@@ -1,0 +1,7 @@
+CoolProp==8.2.0
+jupyterlab==4.7.0
+matplotlib==3.11.2
+nbconvert==7.18.0
+numpy==2.6.0
+pytest==9.2.0
+scipy==1.18.1
