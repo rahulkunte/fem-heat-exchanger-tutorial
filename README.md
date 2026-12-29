@@ -9,7 +9,7 @@ Near 32 °C and 75 bar, the heat capacity of CO₂ jumps by a factor of more tha
 ## The tutorial
 
 1. **[Build and verify the solver](tutorial.ipynb)**: from energy conservation to a working simulation of real CO₂.
-2. **[Revisit our bachelor thesis problem](thesis_revisited.ipynb)**: redo the full study, comparing flow rates, flow directions, and constant and variable heat capacity.
+2. **[Revisit my bachelor thesis problem](thesis_revisited.ipynb)**: redo the full study, comparing flow rates, flow directions, and constant and variable heat capacity.
 
 GitHub shows both notebooks with all plots, so you don't need to install anything to read them.
 
@@ -53,14 +53,13 @@ The model is one-dimensional and steady, with constant pressure and a constant o
 
 ## Background
 
-This tutorial revisits the problem studied in our bachelor thesis, *FEM studies considering supercritical CO2 as the working fluid* (Department of Mechanical Engineering, PES University, Bengaluru, 2020).
-
-- **Thesis authors:** Bilal M.S. Siddiqui, Rahul Sanjay Kunte, Naimur Hussain and Gourab Bal
-- **Guide:** Dr. Jyothiprakash K. H.
-
-The code here is a new Python implementation written by Rahul Kunte with help from Claude. It revisits the problem with a different treatment of heat capacity (enthalpy-based, with fluid properties from CoolProp), so the numbers differ from the thesis.
+The problem comes from a 2020 bachelor thesis at PES University, *FEM studies considering supercritical CO2 as the working fluid* (B. Siddiqui, R. Kunte, N. Hussain and G. Bal, guided by Dr. Jyothiprakash K. H.). This tutorial is a new implementation by Rahul Kunte, built with help from Claude. It treats heat capacity differently, so the numbers differ from the thesis.
 
 ## References
 
 - S. G. Ravikumaur, K. N. Seetharamu, P. A. Aswatha Narayana, "Finite element analysis of shell and tube heat exchanger" (cited in the thesis).
 - I. H. Bell et al., "Pure and Pseudo-pure Fluid Thermophysical Property Evaluation and the Open-Source Thermophysical Property Library CoolProp", *Industrial & Engineering Chemistry Research*, 2014. [doi:10.1021/ie4033999](https://doi.org/10.1021/ie4033999)
+
+## License
+
+[MIT](LICENSE)
